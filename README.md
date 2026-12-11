@@ -2,7 +2,7 @@
 
 **A safety-first Windows PC assistant for gamers.** Clean up junk, find files you no longer use, free memory, manage your game library, check your hardware and keep your software up to date. Everything is in one app, and nothing is deleted without a way back.
 
-> Version **1.9.1** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
+> Version **1.9.2** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
 
 ---
 
@@ -22,6 +22,14 @@
 | 🔄 **Update Center** | One-click app updates through `winget`, with **app icons** and a confirm step. Official links are provided for GPU and chipset drivers, BIOS and SSD firmware (these are never auto-installed). |
 | 🗃️ **Restore files** | Cleaned files go to the Windows Recycle Bin. Restore them with one click until you empty it. A file the bin cannot hold is left alone, never deleted. |
 | 📜 **Activity Log** | Records every cleanup, update, ended process and restore. It can be exported to CSV. |
+
+### New in 1.9.2
+- **New look**: frosted glass in white (the default) or dark, in place of all earlier themes and the custom accent color. On Windows 11 22H2 or later you see a blurred view of what is behind the window.
+- **Tidier layout**: version, author and update check are at the bottom left. The button that folds the sidebar is at the top left.
+- **Security**: the interface now loads straight from the app instead of from files on disk, web content is restricted to PC Mate's own code, and Windows tools are always started from the Windows folder.
+- **Safer closing of programs**: PC Mate checks that a process is still the one you saw before ending it. Windows, driver and anti-cheat processes cannot be ended.
+- **Reliability**: settings and the activity log survive a crash or power cut.
+- Fixed: a blank window when PC Mate was reopened right after closing or updating, a crash when a second copy was started while one ran as administrator, items with read-only files that could not be removed from the Recycle Bin, and empty save backups.
 
 ### New in 1.9.1
 - **List or cards**: every page with a list has a switch in the top right corner. Each page remembers your choice.
@@ -143,7 +151,7 @@
 
 ## 📥 Install
 
-1. Download `PCMate-v1.9.1-win-x64.zip` from **Releases**.
+1. Download `PCMate-v1.9.2-win-x64.zip` from **Releases**.
 2. Unzip it and run `PCMate.exe`. It is portable, so no installation is needed.
 3. Optional: check the file hash against `SHA256.txt`:
    ```powershell
