@@ -2,7 +2,7 @@
 
 **A safety-first Windows PC assistant for gamers.** Clean up junk, find files you no longer use, free memory, manage your game library, check your hardware and keep your software up to date. Everything is in one app, and nothing is deleted without a way back.
 
-> Version **1.3.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
+> Version **1.4.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
 
 ---
 
@@ -13,12 +13,18 @@
 | 🧹 **Junk Cleanup** | Scans temp files, caches, crash dumps, thumbnails, the Recycle Bin and more. Items are graded 🟢 Safe / 🟡 Caution / 🔴 Not recommended, and only 🟢 items are checked by default. Game saves are protected by a whitelist. |
 | 📦 **Idle Files** | Finds installers, archives and programs (`.exe .msi .zip .7z .rar .iso .img`) that you haven't opened in 7–360 days. Executables inside system folders are locked. |
 | 🧠 **Memory** | Shows what is using RAM, grouped by apps, background, drivers, anti-cheat and system. You pick what to trim or close. System, driver and anti-cheat processes are locked. |
+| 🚀 **Startup Apps** | Turns startup programs on or off. Security and driver software is locked. Nothing is deleted. |
 | 🎮 **Game Library** | Detects Steam, Epic, Xbox / Microsoft Store, GOG, EA app, Ubisoft Connect and Battle.net games. Shows **cover art** (grid or list view), size, last played and save locations, with one-click save backup and uninstall through the platform's own uninstaller. |
 | 🖥️ **Hardware** | CPU, GPU, RAM, motherboard, storage, monitor, keyboard, mouse and cooler. Includes a live CPU/memory benchmark, game requirements check, a performance ladder and an upgrade simulator. Every performance number shows its public source. |
 | 💡 **Lighting** | 23 lighting effects for all your RGB devices through OpenRGB. Off by default, so PC Mate never touches your RGB settings unless you turn it on. |
 | 🔄 **Update Center** | One-click app updates through `winget`, with **app icons** and a confirm step. Official links are provided for GPU and chipset drivers, BIOS and SSD firmware (these are never auto-installed). |
 | 🗃️ **Quarantine** | Every cleanup goes to a quarantine first. It is kept for 14 days by default and capped at 10% of the drive, and you can restore it with one click. |
 | 📜 **Activity Log** | Records every cleanup, update, ended process and restore. It can be exported to CSV. |
+
+### New in 1.4.0
+- **Battery health** on laptops: how much capacity is left compared with new, charge cycles, and plain advice (from the Windows battery report).
+- **Startup apps**: turn off programs that start with Windows, one by one or all suggested ones. It can be undone at any time, and security and driver software is locked.
+- **Better game fit on laptops**: laptop graphics chips are compared with laptop data only. If there is none, the result is "cannot tell", with a checkbox to estimate from the desktop part instead.
 
 ### New in 1.3.0
 - **Scans keep running** when you open another page, and the results are still there when you come back.
@@ -70,7 +76,7 @@
 
 ## 📥 Install
 
-1. Download `PCMate-v1.3.0-win-x64.zip` from **Releases**.
+1. Download `PCMate-v1.4.0-win-x64.zip` from **Releases**.
 2. Unzip it and run `PCMate.exe`. It is portable, so no installation is needed.
 3. Optional: check the file hash against `SHA256.txt`:
    ```powershell
