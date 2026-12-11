@@ -2,7 +2,7 @@
 
 **A safety-first Windows PC assistant for gamers.** Clean up junk, find files you no longer use, free memory, manage your game library, check your hardware and keep your software up to date. Everything is in one app, and nothing is deleted without a way back.
 
-> Version **1.9.6** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
+> Version **1.9.7** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
 
 ---
 
@@ -22,6 +22,10 @@
 | 🔄 **Update Center** | One-click app updates through `winget`, with **app icons** and a confirm step. Official links are provided for GPU and chipset drivers, BIOS and SSD firmware (these are never auto-installed). |
 | 🗃️ **Restore files** | Cleaned files go to the Windows Recycle Bin. Restore them with one click until you empty it. A file the bin cannot hold is left alone, never deleted. |
 | 📜 **Activity Log** | Records every cleanup, update, ended process and restore. It can be exported to CSV. |
+
+### New in 1.9.7
+- **Christmas look**: festive colors, gentle snow and a quiet music box. On until December 31, and you can turn it off in Settings.
+- **Video thumbnails** on the Game recordings page, made by Windows on your PC.
 
 ### New in 1.9.6
 - **Update from the web**: if the download is slow, stop it and open the release page instead.
@@ -173,7 +177,7 @@
 
 ## 📥 Install
 
-1. Download `PCMate-v1.9.6-win-x64.zip` from **Releases**.
+1. Download `PCMate-v1.9.7-win-x64.zip` from **Releases**.
 2. Unzip it and run `PCMate.exe`. It is portable, so no installation is needed.
 3. Optional: check the file hash against `SHA256.txt`:
    ```powershell
