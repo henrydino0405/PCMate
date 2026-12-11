@@ -2,7 +2,7 @@
 
 **A safety-first Windows PC assistant for gamers.** Clean up junk, find files you no longer use, free memory, manage your game library, check your hardware and keep your software up to date. Everything is in one app, and nothing is deleted without a way back.
 
-> Version **1.6.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
+> Version **1.6.1** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
 
 ---
 
@@ -22,6 +22,11 @@
 | 🔄 **Update Center** | One-click app updates through `winget`, with **app icons** and a confirm step. Official links are provided for GPU and chipset drivers, BIOS and SSD firmware (these are never auto-installed). |
 | 🗃️ **Quarantine** | Every cleanup goes to a quarantine first. It is kept for 14 days by default and capped at 10% of the drive, and you can restore it with one click. |
 | 📜 **Activity Log** | Records every cleanup, update, ended process and restore. It can be exported to CSV. |
+
+### New in 1.6.1
+- **Level 100 gear** (Where Winds Meet): the gear rate now knows the highest rolls of Tier 100 affixes, including All Mystic Skill DMG Boost. Maximums for HP, Physical Defense and Boost Vs. Player Units are not confirmed yet, so they are left out.
+- **New Path moves**: the AI Coach now knows all the moves of Bellstrike - Bolt, and outdated English move names are corrected from the official notices.
+- **Newer CPUs**: official memory speeds for Ryzen 7 9850X3D, Ryzen 9 9950X3D2 and Core Ultra 200S Plus, among others.
 
 ### New in 1.6.0
 - **Gear rate from screenshots** (Where Winds Meet): add a screenshot of each item and PC Mate reads the affixes with the text recognition built into Windows, then estimates your graduation rate and shows which item to replace first. Pictures never leave your PC. It is an estimate based on roll quality (item levels 51 to 96), not an official number.
@@ -95,7 +100,7 @@
 
 ## 📥 Install
 
-1. Download `PCMate-v1.6.0-win-x64.zip` from **Releases**.
+1. Download `PCMate-v1.6.1-win-x64.zip` from **Releases**.
 2. Unzip it and run `PCMate.exe`. It is portable, so no installation is needed.
 3. Optional: check the file hash against `SHA256.txt`:
    ```powershell
