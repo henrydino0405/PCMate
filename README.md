@@ -25,7 +25,7 @@
 
 ### New in 1.6.1
 - **Level 100 gear** (Where Winds Meet): the gear rate now knows the highest rolls of Tier 100 affixes, including All Mystic Skill DMG Boost. Maximums for HP, Physical Defense and Boost Vs. Player Units are not confirmed yet, so they are left out.
-- **New Path moves**: the AI Coach now knows all the moves of Bellstrike - Bolt, and outdated English move names are corrected from the official notices.
+- **New Path moves**: the AI Coach now knows the six officially announced moves of Bellstrike - Bolt, and outdated English move names are corrected from the official notices.
 - **Newer CPUs**: official memory speeds for Ryzen 7 9850X3D, Ryzen 9 9950X3D2 and Core Ultra 200S Plus, among others.
 
 ### New in 1.6.0
