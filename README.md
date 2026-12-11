@@ -2,7 +2,7 @@
 
 **A safety-first Windows PC assistant for gamers.** Clean up junk, find files you no longer use, free memory, manage your game library, check your hardware and keep your software up to date. Everything is in one app, and nothing is deleted without a way back.
 
-> Version **1.7.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
+> Version **1.8.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
 
 ---
 
@@ -22,6 +22,22 @@
 | 🔄 **Update Center** | One-click app updates through `winget`, with **app icons** and a confirm step. Official links are provided for GPU and chipset drivers, BIOS and SSD firmware (these are never auto-installed). |
 | 🗃️ **Quarantine** | Every cleanup goes to a quarantine first. It is kept for 14 days by default and capped at 10% of the drive, and you can restore it with one click. |
 | 📜 **Activity Log** | Records every cleanup, update, ended process and restore. It can be exported to CSV. |
+
+### New in 1.8.0
+- **Built-in updates**: PC Mate tells you when a new version is out and can replace itself after you agree. The download is checked with SHA-256, and no installer is needed.
+- **Character totals** (Where Winds Meet): reads the attribute page, checks your three rates against your Path, and shows which item each number comes from.
+- **My gear** opens in place, with pictures cut from your own screenshots.
+- **Startup apps**: tick what should open with Windows, then apply everything at once.
+- **Laptops in the performance ladder**: 40 laptop GPUs and 64 laptop CPUs with public 3DMark scores.
+- **AI Coach** page redesigned.
+- **New look**: a light White Gold theme by default and a new Black Gold theme, with restrained metal edges in place of the busy brushed finish. The sidebar can fold down to icons, and a custom colour now tints the whole window.
+- **Market prices** for your parts in Taiwan, Australia, the US and China, shown in TWD, AUD, USD, RMB, JPY or HKD. US prices are converted from the Taiwan price, with a link to the store search.
+- **Internet speed test**: download, upload, latency and jitter (servers by Cloudflare), with a history.
+- **Full specifications**: click any processor or graphics card in the performance ladder or the model library. Model names are no longer cut off.
+- **Can it run?** now gives a verdict on your whole PC, and shows how far each part is above the recommendation.
+- **Memory**: select whole groups, drag over rows, or Shift-click a range.
+- **Benchmark**: pressing Start again now starts the run after one confirmation.
+- **Mouse side buttons** (and Alt + arrow keys) go back and forward, and a help button lists everything PC Mate can do.
 
 ### New in 1.7.0
 - **Metal finish**: every theme now has brushed panels, bevelled edges and a highlight that follows the pointer.
@@ -112,7 +128,7 @@
 
 ## 📥 Install
 
-1. Download `PCMate-v1.7.0-win-x64.zip` from **Releases**.
+1. Download `PCMate-v1.8.0-win-x64.zip` from **Releases**.
 2. Unzip it and run `PCMate.exe`. It is portable, so no installation is needed.
 3. Optional: check the file hash against `SHA256.txt`:
    ```powershell
