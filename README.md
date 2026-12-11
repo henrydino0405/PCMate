@@ -2,7 +2,7 @@
 
 **A safety-first Windows PC assistant for gamers.** Clean up junk, find files you no longer use, free memory, manage your game library, check your hardware and keep your software up to date. Everything is in one app, and nothing is deleted without a way back.
 
-> Version **1.2.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
+> Version **1.3.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
 
 ---
 
@@ -19,6 +19,15 @@
 | 🔄 **Update Center** | One-click app updates through `winget`, with **app icons** and a confirm step. Official links are provided for GPU and chipset drivers, BIOS and SSD firmware (these are never auto-installed). |
 | 🗃️ **Quarantine** | Every cleanup goes to a quarantine first. It is kept for 14 days by default and capped at 10% of the drive, and you can restore it with one click. |
 | 📜 **Activity Log** | Records every cleanup, update, ended process and restore. It can be exported to CSV. |
+
+### New in 1.3.0
+- **Scans keep running** when you open another page, and the results are still there when you come back.
+- **Find and sort for me** in Idle Files: it finds your download and installer folders, scans them and sorts the files by risk. Only 🟢 items are ticked, and nothing moves until you confirm.
+- **Game pages**: click a game to see its description, release date, developer, screenshots and whether your PC can run it (data from the Steam store).
+- **Game fit badges**: every row shows how your PC does, with a 🏆 when everything beats the recommended specs.
+- **Brand logos** on the left of each row in the model library.
+- **Update all** in the Update Center, with one confirmation and a live status for each app.
+- **Delete all permanently** in Quarantine, with a confirmation.
 
 ### New in 1.2.0
 - **Lighting page**: control RAM, GPU, motherboard, keyboard and mouse RGB in one place, with 23 effects (rainbow wave, breathing, comet, fire, aurora, police, heartbeat and more), live previews, speed, brightness and two colours. Devices are scanned automatically, and a Scan button rescans them. PC Mate can start an installed OpenRGB in the background. PC Mate talks to OpenRGB's SDK server (127.0.0.1:6742) with its own client. The whole feature is **off by default**. Animated effects keep playing from the system tray when you close the window, and an optional sign-in setting re-applies your last lighting.
@@ -61,7 +70,7 @@
 
 ## 📥 Install
 
-1. Download `PCMate-v1.2.0-win-x64.zip` from **Releases**.
+1. Download `PCMate-v1.3.0-win-x64.zip` from **Releases**.
 2. Unzip it and run `PCMate.exe`. It is portable, so no installation is needed.
 3. Optional: check the file hash against `SHA256.txt`:
    ```powershell
