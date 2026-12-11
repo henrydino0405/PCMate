@@ -2,7 +2,7 @@
 
 **A safety-first Windows PC assistant for gamers.** Clean up junk, find files you no longer use, free memory, manage your game library, check your hardware and keep your software up to date. Everything is in one app, and nothing is deleted without a way back.
 
-> Version **1.4.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
+> Version **1.5.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
 
 ---
 
@@ -14,12 +14,22 @@
 | 📦 **Idle Files** | Finds installers, archives and programs (`.exe .msi .zip .7z .rar .iso .img`) that you haven't opened in 7–360 days. Executables inside system folders are locked. |
 | 🧠 **Memory** | Shows what is using RAM, grouped by apps, background, drivers, anti-cheat and system. You pick what to trim or close. System, driver and anti-cheat processes are locked. |
 | 🚀 **Startup Apps** | Turns startup programs on or off. Security and driver software is locked. Nothing is deleted. |
+| 🤖 **AI Coach** | Helps you review a gameplay clip with your own AI (Gemini, ChatGPT, Claude). It writes the prompt, reads the reply back in and keeps a history with scores and video jumps. |
+| 🩺 **Health check** | One click checks disks, memory, junk, startup apps and updates, and tells you in plain words what to look at. It changes nothing. |
 | 🎮 **Game Library** | Detects Steam, Epic, Xbox / Microsoft Store, GOG, EA app, Ubisoft Connect and Battle.net games. Shows **cover art** (grid or list view), size, last played and save locations, with one-click save backup and uninstall through the platform's own uninstaller. |
 | 🖥️ **Hardware** | CPU, GPU, RAM, motherboard, storage, monitor, keyboard, mouse and cooler. Includes a live CPU/memory benchmark, game requirements check, a performance ladder and an upgrade simulator. Every performance number shows its public source. |
 | 💡 **Lighting** | 23 lighting effects for all your RGB devices through OpenRGB. Off by default, so PC Mate never touches your RGB settings unless you turn it on. |
 | 🔄 **Update Center** | One-click app updates through `winget`, with **app icons** and a confirm step. Official links are provided for GPU and chipset drivers, BIOS and SSD firmware (these are never auto-installed). |
 | 🗃️ **Quarantine** | Every cleanup goes to a quarantine first. It is kept for 14 days by default and capped at 10% of the drive, and you can restore it with one click. |
 | 📜 **Activity Log** | Records every cleanup, update, ended process and restore. It can be exported to CSV. |
+
+### New in 1.5.0
+- **New home page**: opens with "What would you like to do?" and lists every feature with a plain description. The menu is grouped the same way, with clearer names.
+- **AI Coach**: pick a gameplay clip and an AI you already use. PC Mate copies a prompt made for the game type, opens the AI's site, and turns the reply into a report with mistakes you can jump to in the video, scores and a comparison with your last run. PC Mate uploads nothing itself; you choose what to give the AI.
+- For AIs that cannot watch video, it makes time-stamped picture sheets from the clip.
+- **My Gear**: keep your gear sets with the graduation rate from a player-made calculator, read affixes from screenshots with your own AI, and compare sets. The coach then shows gear and skill side by side. PC Mate does not work out the rate itself.
+- **Easier to use**: a search box on the Home page (Ctrl + K), Undo right after a cleanup, three text sizes, a short first-run guide, and a notification when a long scan finishes.
+- **Safer quarantine**: files that could not be restored or deleted stay in the list, and an interrupted cleanup is recovered on the next start.
 
 ### New in 1.4.0
 - **Battery health** on laptops: how much capacity is left compared with new, charge cycles, and plain advice (from the Windows battery report).
@@ -49,6 +59,7 @@
 - **Light theme by default**. The four dark themes are one click away.
 - **New click sounds**: brighter, 40% louder, and different for navigation, tabs, toggles, main actions, warnings, success and errors.
 - **Data sources**: Tom's Hardware GPU and CPU Benchmarks Hierarchy (gaming and apps) and Blender Open Data (CC0, rendering). The date of each source is shown in the app.
+- **Game requirements**: parts are compared using gaming tests where they exist; Blender scores are only a fallback, and unclear cases show "cannot tell".
 - Brand and model names belong to their owners and are used only to identify products. PC Mate is not affiliated with or endorsed by any of them.
 
 ### New in 1.1.0
@@ -76,7 +87,7 @@
 
 ## 📥 Install
 
-1. Download `PCMate-v1.4.0-win-x64.zip` from **Releases**.
+1. Download `PCMate-v1.5.0-win-x64.zip` from **Releases**.
 2. Unzip it and run `PCMate.exe`. It is portable, so no installation is needed.
 3. Optional: check the file hash against `SHA256.txt`:
    ```powershell
