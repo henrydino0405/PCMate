@@ -2,7 +2,7 @@
 
 **A safety-first Windows PC assistant for gamers.** Clean up junk, find files you no longer use, free memory, manage your game library, check your hardware and keep your software up to date. Everything is in one app, and nothing is deleted without a way back.
 
-> Version **1.9.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
+> Version **1.9.1** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
 
 ---
 
@@ -22,6 +22,12 @@
 | 🔄 **Update Center** | One-click app updates through `winget`, with **app icons** and a confirm step. Official links are provided for GPU and chipset drivers, BIOS and SSD firmware (these are never auto-installed). |
 | 🗃️ **Restore files** | Cleaned files go to the Windows Recycle Bin. Restore them with one click until you empty it. A file the bin cannot hold is left alone, never deleted. |
 | 📜 **Activity Log** | Records every cleanup, update, ended process and restore. It can be exported to CSV. |
+
+### New in 1.9.1
+- **List or cards**: every page with a list has a switch in the top right corner. Each page remembers your choice.
+- **Select all** button in the Recycle Bin. The box at the top now ticks itself, and the list no longer jumps back up after each tick.
+- **My hardware** pages are big buttons again instead of a drop-down.
+- **English wording** rewritten with standard Windows, hardware and game terms. “Graduation rate” is now **Gear rating**.
 
 ### New in 1.9.0
 - **New default look**: Sky Blue, a clean white and blue theme in place of White Gold.
@@ -137,7 +143,7 @@
 
 ## 📥 Install
 
-1. Download `PCMate-v1.9.0-win-x64.zip` from **Releases**.
+1. Download `PCMate-v1.9.1-win-x64.zip` from **Releases**.
 2. Unzip it and run `PCMate.exe`. It is portable, so no installation is needed.
 3. Optional: check the file hash against `SHA256.txt`:
    ```powershell
