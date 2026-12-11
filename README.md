@@ -2,7 +2,7 @@
 
 **A safety-first Windows PC assistant for gamers.** Clean up junk, find files you no longer use, free memory, manage your game library, check your hardware and keep your software up to date. Everything is in one app, and nothing is deleted without a way back.
 
-> Version **1.8.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
+> Version **1.9.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
 
 ---
 
@@ -16,12 +16,21 @@
 | 🚀 **Startup Apps** | Turns startup programs on or off. Security and driver software is locked. Nothing is deleted. |
 | 🤖 **AI Coach** | Helps you review a gameplay clip with your own AI (Gemini, ChatGPT, Claude). It writes the prompt, reads the reply back in and keeps a history with scores and video jumps. |
 | 🩺 **Health check** | One click checks disks, memory, junk, startup apps and updates, and tells you in plain words what to look at. It changes nothing. |
-| 🎮 **Game Library** | Detects Steam, Epic, Xbox / Microsoft Store, GOG, EA app, Ubisoft Connect and Battle.net games. Shows **cover art** (grid or list view), size, last played and save locations, with one-click save backup and uninstall through the platform's own uninstaller. |
+| 🎮 **Game Library** | Detects Steam, Epic, Xbox / Microsoft Store, GOG, EA app, Ubisoft Connect and Battle.net games, plus Where Winds Meet from its official launcher. Shows **cover art** (grid or list view), size, last played and save locations, with one-click save backup and uninstall through the platform's own uninstaller. |
 | 🖥️ **Hardware** | CPU, GPU, RAM, motherboard, storage, monitor, keyboard, mouse and cooler. Includes a live CPU/memory benchmark, game requirements check, a performance ladder and an upgrade simulator. Every performance number shows its public source. |
 | 💡 **Lighting** | 23 lighting effects for all your RGB devices through OpenRGB. Off by default, so PC Mate never touches your RGB settings unless you turn it on. |
 | 🔄 **Update Center** | One-click app updates through `winget`, with **app icons** and a confirm step. Official links are provided for GPU and chipset drivers, BIOS and SSD firmware (these are never auto-installed). |
-| 🗃️ **Quarantine** | Every cleanup goes to a quarantine first. It is kept for 14 days by default and capped at 10% of the drive, and you can restore it with one click. |
+| 🗃️ **Restore files** | Cleaned files go to the Windows Recycle Bin. Restore them with one click until you empty it. A file the bin cannot hold is left alone, never deleted. |
 | 📜 **Activity Log** | Records every cleanup, update, ended process and restore. It can be exported to CSV. |
+
+### New in 1.9.0
+- **New default look**: Sky Blue, a clean white and blue theme in place of White Gold.
+- **Recycle Bin instead of quarantine**: cleaned files go to the Windows Recycle Bin. Files cleaned by older versions can still be restored.
+- **Where Winds Meet from the official launcher** is now found by the game scan.
+- **WWM Coach**: Gear Rate and Gameplay Review have their own place in the sidebar, with an example screenshot to follow.
+- **Feedback** button: fill in a short form or post on GitHub. Nothing is sent until you submit it.
+- **My hardware** pages are in a drop-down, and the model library is a list you can sort.
+- Fixed: labels covering the speed test gauge, and long names being cut off.
 
 ### New in 1.8.0
 - **Built-in updates**: PC Mate tells you when a new version is out and can replace itself after you agree. The download is checked with SHA-256, and no installer is needed.
@@ -117,7 +126,7 @@
 
 ## 🛡️ Safety design
 
-- **Quarantine, not delete.** Cleaned files are moved and can be restored. Permanent deletion always asks twice.
+- **Recycle Bin, not delete.** Cleaned files go to the Windows Recycle Bin and can be restored. Emptying the bin always asks twice.
 - **Whitelist.** Game save folders (Saved Games, Documents\My Games, Steam `userdata`, Rockstar, EA, Ubisoft and more) are locked. Unlocking needs a double confirmation and a 3-second countdown, and the whitelist re-locks itself after the cleanup.
 - **Least privilege.** The app runs as a standard user and only asks for administrator rights when a task needs them.
 - **No telemetry.** Nothing is uploaded. Network access is limited to Steam (covers, requirements, survey), `winget` and the optional GitHub update check.
@@ -128,7 +137,7 @@
 
 ## 📥 Install
 
-1. Download `PCMate-v1.8.0-win-x64.zip` from **Releases**.
+1. Download `PCMate-v1.9.0-win-x64.zip` from **Releases**.
 2. Unzip it and run `PCMate.exe`. It is portable, so no installation is needed.
 3. Optional: check the file hash against `SHA256.txt`:
    ```powershell
@@ -162,7 +171,7 @@ dotnet publish -c Release -r win-x64 --self-contained true \
 | What | Where |
 |---|---|
 | Settings, log, caches | `%LocalAppData%\PCMate\` |
-| Quarantine | `X:\PCMate.Quarantine\` (same drive, hidden) or `%LocalAppData%\PCMate\quarantine\` |
+| Files cleaned by version 1.8.0 or earlier | `X:\PCMate.Quarantine\` (same drive, hidden) or `%LocalAppData%\PCMate\quarantine\` |
 | Save backups | `Documents\PCMate\SaveBackups\` |
 
 ---
@@ -177,7 +186,7 @@ dotnet publish -c Release -r win-x64 --self-contained true \
 
 ## ⚠️ Disclaimer
 
-PC Mate moves files to a quarantine and uses Windows' own tools for updates and uninstalls, but you are responsible for what you choose to clean. Always keep backups of important data. Drivers and BIOS should be updated from the manufacturer's official site only.
+PC Mate moves files to the Recycle Bin and uses Windows' own tools for updates and uninstalls, but you are responsible for what you choose to clean. Always keep backups of important data. Drivers and BIOS should be updated from the manufacturer's official site only.
 
 Game names and cover art are the property of their respective owners and are shown for identification only.
 
