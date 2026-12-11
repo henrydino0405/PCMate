@@ -2,7 +2,7 @@
 
 **A safety-first Windows PC assistant for gamers.** Clean up junk, find files you no longer use, free memory, manage your game library, check your hardware and keep your software up to date. Everything is in one app, and nothing is deleted without a way back.
 
-> Version **1.5.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
+> Version **1.6.0** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
 
 ---
 
@@ -22,6 +22,14 @@
 | 🔄 **Update Center** | One-click app updates through `winget`, with **app icons** and a confirm step. Official links are provided for GPU and chipset drivers, BIOS and SSD firmware (these are never auto-installed). |
 | 🗃️ **Quarantine** | Every cleanup goes to a quarantine first. It is kept for 14 days by default and capped at 10% of the drive, and you can restore it with one click. |
 | 📜 **Activity Log** | Records every cleanup, update, ended process and restore. It can be exported to CSV. |
+
+### New in 1.6.0
+- **Gear rate from screenshots** (Where Winds Meet): add a screenshot of each item and PC Mate reads the affixes with the text recognition built into Windows, then estimates your graduation rate and shows which item to replace first. Pictures never leave your PC. It is an estimate based on roll quality (item levels 51 to 96), not an official number.
+- **Real move names in the AI Coach** (Where Winds Meet): the prompt lists the official martial arts and moves, and names the AI is not sure about are marked.
+- **No surprise restarts**: if an installer tries to restart Windows during updates, PC Mate holds it back and asks you. A restart you approve has a countdown you can cancel. A forced restart cannot be blocked.
+- **Export report**: save your device list, benchmark and performance ranking as a PDF or web page, or copy it as text.
+- **Brand logos** on the device banners.
+- **Update check for PC Mate works out of the box.**
 
 ### New in 1.5.0
 - **New home page**: opens with "What would you like to do?" and lists every feature with a plain description. The menu is grouped the same way, with clearer names.
@@ -87,14 +95,14 @@
 
 ## 📥 Install
 
-1. Download `PCMate-v1.5.0-win-x64.zip` from **Releases**.
+1. Download `PCMate-v1.6.0-win-x64.zip` from **Releases**.
 2. Unzip it and run `PCMate.exe`. It is portable, so no installation is needed.
 3. Optional: check the file hash against `SHA256.txt`:
    ```powershell
    Get-FileHash .\PCMate.exe -Algorithm SHA256
    ```
 
-> **Requirements:** Windows 10 or 11 (64-bit) and the Microsoft Edge **WebView2 Runtime**, which is preinstalled on Windows 11 and most Windows 10 PCs.
+> **Requirements:** Windows 10 (version 2004 or later) or Windows 11, 64-bit, and the Microsoft Edge **WebView2 Runtime**, which is preinstalled on Windows 11 and most Windows 10 PCs.
 >
 > **SmartScreen:** the build is not code-signed yet, so Windows may show *"Windows protected your PC"*. Click **More info → Run anyway**.
 
