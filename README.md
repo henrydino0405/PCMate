@@ -2,7 +2,7 @@
 
 **A safety-first Windows PC assistant for gamers.** Clean up junk, find files you no longer use, free memory, manage your game library, check your hardware and keep your software up to date. Everything is in one app, and nothing is deleted without a way back.
 
-> Version **1.9.3** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
+> Version **1.9.4** · Windows 10 / 11 (x64) · Traditional Chinese / Simplified Chinese / English
 
 ---
 
@@ -22,6 +22,13 @@
 | 🔄 **Update Center** | One-click app updates through `winget`, with **app icons** and a confirm step. Official links are provided for GPU and chipset drivers, BIOS and SSD firmware (these are never auto-installed). |
 | 🗃️ **Restore files** | Cleaned files go to the Windows Recycle Bin. Restore them with one click until you empty it. A file the bin cannot hold is left alone, never deleted. |
 | 📜 **Activity Log** | Records every cleanup, update, ended process and restore. It can be exported to CSV. |
+
+### New in 1.9.4
+- **What fills my drive**: a map of the folders and games that take up the most space. Click a block to look inside. It only reads sizes and deletes nothing.
+- **Get ready to play**: pick background apps to close before a game, and reopen them with one click afterwards. Apps marked "Check first" are never forced to close.
+- **Drive health warnings**: the health check now looks at your drives, and the Home page tells you to back up when one is failing.
+- **Glass clarity** slider in the theme panel (Windows 11 22H2 or later).
+- Fixed: crowded text in "Can it run?", and Where Winds Meet names shown in the wrong script in Simplified Chinese.
 
 ### New in 1.9.3
 - Fixed: the theme panel was cut off at the left edge, and panels, messages and search results were too transparent to read.
@@ -155,7 +162,7 @@
 
 ## 📥 Install
 
-1. Download `PCMate-v1.9.3-win-x64.zip` from **Releases**.
+1. Download `PCMate-v1.9.4-win-x64.zip` from **Releases**.
 2. Unzip it and run `PCMate.exe`. It is portable, so no installation is needed.
 3. Optional: check the file hash against `SHA256.txt`:
    ```powershell
